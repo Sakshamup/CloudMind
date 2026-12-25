@@ -166,9 +166,6 @@ Classification confidence and data sufficiency depend on the available historica
 ### Overview Dashboard
 ![CloudMind Overview](screenshots/Screenshot 2026-12-25 135149.png)
 
-### Monitoring
-![Monitoring](docs/screenshots/monitoring.png)
-
 ### AI Cloud Advisor
 ![AI Cloud Advisor](screenshots/Screenshot 2026-12-25 135203.png)
 
