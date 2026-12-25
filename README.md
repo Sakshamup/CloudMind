@@ -6,11 +6,7 @@ CloudMind is an AI-powered cloud resource monitoring and optimization platform d
 
 It combines a Python-based backend, machine learning models, persistent historical data, cloud-service simulation, and Generative AI to provide a unified cloud intelligence dashboard.
 
-# ☁️ CloudMind — AI-Powered Cloud Resource Monitoring & Optimization
-
 🚀 **Live Demo:** [Open CloudMind](https://cloudmind-7nxi.onrender.com)
-
-**Monitor. Analyze. Optimize. Understand your cloud infrastructure with AI.**
 
 > **Important — Simulation and infrastructure disclaimer**
 >
