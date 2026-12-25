@@ -161,17 +161,6 @@ Workload categories can help distinguish compute-intensive, memory-intensive, an
 
 Classification confidence and data sufficiency depend on the available historical information.
 
-## 📸 Screenshots
-
-### Overview Dashboard
-![CloudMind Overview](screenshots/Screenshot 2026-12-25 135149.png)
-
-### AI Cloud Advisor
-![AI Cloud Advisor](screenshots/Screenshot 2026-12-25 135203.png)
-
-### AI Overview
-![AI Overview](screenshots/Screenshot 2026-12-25 135229.png)
-
 ### 6. Anomaly Detection
 
 Identifies unusual patterns in resource utilization.
